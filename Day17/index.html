@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 17: Expense Tracker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+
+    <div class="w-full max-w-md bg-white p-8 rounded-xl shadow-2xl">
+        <h1 class="text-2xl font-bold text-center text-gray-800 mb-6">Expense Tracker</h1>
+
+        <div class="text-center mb-8">
+            <h2 class="text-sm uppercase tracking-wide text-gray-500">Your Balance</h2>
+            <h1 id="balance" class="text-4xl font-bold text-gray-900">$0.00</h1>
+        </div>
+
+        <div class="flex justify-between bg-white shadow-sm border rounded-lg p-4 mb-8">
+            <div class="text-center flex-1 border-r">
+                <h3 class="text-xs uppercase text-gray-500 font-bold">Income</h3>
+                <p id="money-plus" class="text-green-500 text-xl font-semibold">+$0.00</p>
+            </div>
+            <div class="text-center flex-1">
+                <h3 class="text-xs uppercase text-gray-500 font-bold">Expense</h3>
+                <p id="money-minus" class="text-red-500 text-xl font-semibold">-$0.00</p>
+            </div>
+        </div>
+
+        <h3 class="text-lg font-bold border-b pb-2 mb-4">History</h3>
+        <ul id="list" class="space-y-3 mb-8 max-h-48 overflow-y-auto">
+            </ul>
+
+        <h3 class="text-lg font-bold border-b pb-2 mb-4">Add Transaction</h3>
+        <form id="form" class="space-y-4">
+            <div>
+                <label class="block text-sm font-medium">Description</label>
+                <input type="text" id="text" placeholder="Enter description..." class="w-full p-2 border rounded-md">
+            </div>
+            <div>
+                <label class="block text-sm font-medium">Amount <br> <span class="text-xs text-gray-400">(negative = expense, positive = income)</span></label>
+                <input type="number" id="amount" placeholder="Enter amount..." class="w-full p-2 border rounded-md">
+            </div>
+            <button class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2 rounded-md transition">Add Transactiom</button>
+        </form>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
